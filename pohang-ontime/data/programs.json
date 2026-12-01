@@ -144,6 +144,30 @@
     "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261126_001&menu_site_id=performance_detail"
   },
   {
+    "id": "phcf-EVT_20261130_001",
+    "org": "문화예술팩토리",
+    "orgShort": "문화예술팩토리",
+    "title": "2026 꿈의 스튜디오 포항 성과전시회 \"이면지의 낙서처럼\"",
+    "place": "문화예술팩토리 4층 아트갤러리",
+    "target": "전체",
+    "fee": "무료 관람",
+    "capacity": null,
+    "enrolled": null,
+    "waitCapacity": 0,
+    "waitEnrolled": 0,
+    "openAt": null,
+    "deadline": null,
+    "eventEnd": "2026-12-12",
+    "schedule": "2026.12.03 ~ 12.12 09:00~18:00",
+    "applyRule": "",
+    "unit": "명",
+    "presets": [
+      "outing",
+      "weekend"
+    ],
+    "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261130_001&menu_site_id=performance_detail"
+  },
+  {
     "id": "phcf-FST_HOMIGOT_2026_001",
     "org": "호미곶해맞이광장",
     "orgShort": "호미곶해맞이광장",
