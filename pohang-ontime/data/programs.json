@@ -192,6 +192,30 @@
     "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261201_001&menu_site_id=performance_detail"
   },
   {
+    "id": "phcf-EVT_20261204_002",
+    "org": "구룡포생활문화센터(아라예술촌)",
+    "orgShort": "구룡포생활문화센터(아라예술촌)",
+    "title": "구룡포생활문화센터 2026 생활문화 동호회 활동 공간 지원사업 성과공유전《흙으로 빚고, 색으로 채우다》",
+    "place": "구룡포생활문화센터(아라예술촌)",
+    "target": "누구나",
+    "fee": "무료 관람",
+    "capacity": null,
+    "enrolled": null,
+    "waitCapacity": 0,
+    "waitEnrolled": 0,
+    "openAt": null,
+    "deadline": null,
+    "eventEnd": "2026-12-29",
+    "schedule": "2026.12.05 ~ 12.29",
+    "applyRule": "",
+    "unit": "명",
+    "presets": [
+      "outing",
+      "weekend"
+    ],
+    "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261204_002&menu_site_id=performance_detail"
+  },
+  {
     "id": "phcf-FST_HOMIGOT_2026_001",
     "org": "호미곶해맞이광장",
     "orgShort": "호미곶해맞이광장",
