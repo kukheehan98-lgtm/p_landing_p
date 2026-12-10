@@ -192,6 +192,54 @@
     "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261204_002&menu_site_id=performance_detail"
   },
   {
+    "id": "phcf-EVT_20261210_001",
+    "org": "문화예술팩토리",
+    "orgShort": "문화예술팩토리",
+    "title": "2026 문화예술팩토리 문화예술교육 프로그램 <소담소담, 포항의 소리를 담다 성과전시회>",
+    "place": "문화예술팩토리 3층 멀티미디어홀",
+    "target": "전체",
+    "fee": "무료 관람",
+    "capacity": null,
+    "enrolled": null,
+    "waitCapacity": 0,
+    "waitEnrolled": 0,
+    "openAt": null,
+    "deadline": null,
+    "eventEnd": "2026-12-16",
+    "schedule": "2026.12.10 ~ 12.16 09:00~18:00",
+    "applyRule": "",
+    "unit": "명",
+    "presets": [
+      "outing",
+      "weekend"
+    ],
+    "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261210_001&menu_site_id=performance_detail"
+  },
+  {
+    "id": "phcf-EVT_20261210_002",
+    "org": "문화예술팩토리",
+    "orgShort": "문화예술팩토리",
+    "title": "아르코공연연습센터@포항X문화예술팩토리 <팸-스테이지 : 모두의 무대>",
+    "place": "문화예술팩토리 3층 멀티미디어홀",
+    "target": "전체",
+    "fee": "무료 관람",
+    "capacity": null,
+    "enrolled": null,
+    "waitCapacity": 0,
+    "waitEnrolled": 0,
+    "openAt": null,
+    "deadline": null,
+    "eventEnd": "2026-12-19",
+    "schedule": "2026.12.19 16:00~18:00 (1회)",
+    "applyRule": "",
+    "unit": "명",
+    "presets": [
+      "outing",
+      "weekend"
+    ],
+    "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261210_002&menu_site_id=performance_detail"
+  },
+  {
     "id": "phcf-FST_HOMIGOT_2026_001",
     "org": "호미곶해맞이광장",
     "orgShort": "호미곶해맞이광장",
