@@ -214,6 +214,30 @@
     "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261215_001&menu_site_id=performance_detail"
   },
   {
+    "id": "phcf-EVT_20261217_001",
+    "org": "귀비고",
+    "orgShort": "귀비고",
+    "title": "귀비고 미리크리스마스 국악캐럴 콘서트",
+    "place": "귀비고/신라마을 제2전시관",
+    "target": "전체",
+    "fee": "무료 관람",
+    "capacity": null,
+    "enrolled": null,
+    "waitCapacity": 0,
+    "waitEnrolled": 0,
+    "openAt": null,
+    "deadline": null,
+    "eventEnd": "2026-12-20",
+    "schedule": "2026.12.19 ~ 12.20",
+    "applyRule": "",
+    "unit": "명",
+    "presets": [
+      "outing",
+      "weekend"
+    ],
+    "url": "https://phcf.or.kr/phcf/performance_detail/view.do?eventId=EVT_20261217_001&menu_site_id=performance_detail"
+  },
+  {
     "id": "phcf-FST_HOMIGOT_2026_001",
     "org": "호미곶해맞이광장",
     "orgShort": "호미곶해맞이광장",
