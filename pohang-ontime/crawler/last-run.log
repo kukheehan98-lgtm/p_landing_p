@@ -1,5 +1,5 @@
-실행 2026-12-31 10:08 KST
-수집 시작 — 2026-12-31T01:08:13.530Z
+실행 2027-01-01 10:27 KST
+수집 시작 — 2027-01-01T01:27:09.105Z
   포항시립도서관: 실패 — 응답이 310자뿐 — https://phlib.pohang.go.kr/phlib/module/teach/index.do?menu_idx=24
       돌아온 내용: <br> <br> <center> <h2> The request / response that are contrary to the Web firewall security policies have been blocked. </h2> <table> <tr> <td>Detect time</td> <td></td> </tr> <tr> <td>Detect client IP</td> <td></td> <
   경상북도교육청 영일도서관: 목록 0건
@@ -13,10 +13,10 @@
 완료 — 강좌 내용은 그대로 (기준일만 확인)
 --- 만들어진 파일 ---
 total 32
-drwxr-xr-x 2 runner runner  4096 Dec 31 01:08 .
-drwxr-xr-x 4 runner runner  4096 Dec 31 01:08 ..
--rw-r--r-- 1 runner runner 14610 Dec 31 01:08 fill-log.csv
--rw-r--r-- 1 runner runner  6277 Dec 31 01:08 programs.json
+drwxr-xr-x 2 runner runner  4096 Jan  1 01:27 .
+drwxr-xr-x 4 runner runner  4096 Jan  1 01:27 ..
+-rw-r--r-- 1 runner runner 14610 Jan  1 01:27 fill-log.csv
+-rw-r--r-- 1 runner runner  6277 Jan  1 01:27 programs.json
 --- 바뀐 파일 ---
  M pohang-ontime/crawler/last-run.log
  M pohang-ontime/index.html
